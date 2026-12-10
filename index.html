@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#750d16">
+  <title>Harmoni Alumni UBTH 2026</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><img src="/assets/logo-universitas-bth.webp" alt="Logo Universitas BTH"><span>HARMONI ALUMNI <b>UBTH 2026</b></span></a>
+  <nav><a href="#tentang">Tentang</a><a href="#guest">Guest Star</a><a href="#daftar" class="nav-cta">Registrasi Alumni</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">PUNCAK DIES NATALIS SYNCHRONICE 5.0</div>
+      <h1>Harmoni Alumni<br><em>Universitas BTH 2026</em></h1>
+      <p>Ruang temu, silaturahmi, dan kebersamaan keluarga besar alumni Universitas Bakti Tunas Husada.</p>
+      <div class="free">GRATIS · KHUSUS ALUMNI UBTH</div>
+      <a class="primary" href="#daftar">Daftar & Verifikasi Alumni</a>
+      <div class="event-meta"><span>◷ Selasa, 15 Desember 2026 · 15.00 WIB</span><span>⌖ BTH Convention Hall</span></div>
+    </div>
+    <div class="poster-wrap"><img src="/assets/poster-harmoni-alumni.webp" alt="Poster Harmoni Alumni Universitas BTH 2026"></div>
+  </section>
+  <section class="logos">
+    <img src="/assets/logo-universitas-bth.webp" alt="Universitas BTH">
+    <img src="/assets/logo-bem-ubth.webp" alt="BEM Universitas BTH">
+    <img src="/assets/logo-dies-natalis.webp" alt="Dies Natalis Universitas BTH">
+  </section>
+  <section id="tentang" class="section">
+    <div class="section-kicker">KHUSUS ALUMNI</div><h2>Registrasi dan verifikasi alumni</h2>
+    <p class="lead">Website ini digunakan untuk memverifikasi status alumni sebelum hari acara. Tidak ada pembelian tiket dan tidak ada biaya pendaftaran.</p>
+    <div class="steps">
+      <article><b>01</b><h3>Isi data diri</h3><p>Lengkapi nama, program studi, tahun kelulusan, email, dan WhatsApp.</p></article>
+      <article><b>02</b><h3>Unggah bukti</h3><p>Unggah foto ijazah atau SKL untuk pemeriksaan panitia.</p></article>
+      <article><b>03</b><h3>Tunggu verifikasi</h3><p>Panitia mencocokkan data dan dokumen. Status dapat dipantau dengan kode registrasi.</p></article>
+      <article><b>04</b><h3>Gunakan e-ticket</h3><p>Setelah disetujui, e-ticket QR diberikan untuk check-in di lokasi acara.</p></article>
+    </div>
+  </section>
+  <section id="guest" class="guest">
+    <div><div class="section-kicker">SPECIAL PERFORMANCE</div><h2>Guest Star</h2><p>DJ Cibi x Holiswing · Raisa Zona Project · Supergas feat. DJ Cibiy</p></div>
+    <img src="/assets/poster-harmoni-alumni.webp" alt="Guest star Harmoni Alumni">
+  </section>
+  <section id="daftar" class="section register">
+    <div class="section-kicker">REGISTRASI GRATIS</div><h2>Daftar sebagai alumni UBTH</h2>
+    <p class="lead">Isi formulir berikut. Dokumen hanya digunakan untuk verifikasi oleh panitia yang berwenang.</p>
+    <form id="registrationForm">
+      <label>Nama lengkap<input name="name" required maxlength="120" placeholder="Sesuai identitas"></label>
+      <div class="two">
+        <label>Program studi<select name="program" required><option value="">Pilih program studi</option><option>S1 Farmasi</option><option>D3 Keperawatan</option><option>D3 TLM</option><option>D3 RO</option><option>S1 Kewirausahaan</option><option>S1 Bisnis Digital</option><option>S1 Teknologi Pangan</option><option>S1 Administrasi Rumah Sakit</option><option>Apoteker</option><option>Ners</option></select></label>
+        <label>Tahun kelulusan<input name="graduationYear" required inputmode="numeric" pattern="[0-9]{4}" placeholder="Contoh: 2022"></label>
+      </div>
+      <div class="two">
+        <label>Email aktif<input name="email" type="email" required placeholder="nama@email.com"></label>
+        <label>Nomor WhatsApp<input name="whatsapp" required inputmode="tel" placeholder="08xxxxxxxxxx"></label>
+      </div>
+      <label>Foto ijazah atau SKL<input name="document" type="file" required accept=".jpg,.jpeg,.png,.webp,application/pdf,image/jpeg,image/png,image/webp"></label>
+      <small>Dokumen maksimal 5 MB. Pastikan nama, program studi, dan tahun kelulusan dapat diperiksa. Jangan unggah dokumen milik orang lain.</small>
+      <label class="consent"><input type="checkbox" required> Saya menyatakan data yang diisi benar dan menyetujui penggunaan dokumen untuk verifikasi alumni oleh panitia.</label>
+      <button class="primary" type="submit">Kirim untuk verifikasi</button>
+      <div id="formMessage" role="status"></div>
+    </form>
+    <div class="lookup"><h3>Cek status pendaftaran</h3><form id="lookupForm"><input name="code" required placeholder="Masukkan kode registrasi"><button class="secondary">Cek status</button></form><div id="lookupResult"></div></div>
+  </section>
+</main>
+<footer><div class="footer-logos"><img src="/assets/logo-bem-ubth.webp" alt=""><img src="/assets/logo-dies-natalis.webp" alt=""></div><p>Harmoni Alumni Universitas BTH 2026 · Gratis khusus alumni UBTH</p><small>Selasa, 15 Desember 2026 · BTH Convention Hall · 15.00 WIB</small></footer>
+<script src="/app.js"></script>
+</body></html>
